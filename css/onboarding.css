@@ -1,0 +1,222 @@
+/* Landing & Onboarding Page Styles (index.html) */
+.landing-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  backdrop-filter: blur(12px);
+  background-color: rgba(6, 16, 36, 0.85);
+  border-bottom: 1px solid var(--border-hairline);
+}
+[data-theme="light"] .landing-header {
+  background-color: rgba(255, 255, 255, 0.88);
+}
+
+.landing-header-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.landing-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.landing-nav {
+  display: none;
+  align-items: center;
+  gap: 1.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+.landing-nav a:hover { color: var(--text-primary); }
+
+.landing-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.landing-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  width: 100%;
+}
+
+.landing-section--bordered {
+  border-top: 1px solid var(--border-hairline);
+}
+
+.landing-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: stretch;
+  padding-top: 4rem;
+  padding-bottom: 4.5rem;
+}
+
+.hero-kicker {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #22d3ee;
+}
+
+.hero-title {
+  font-size: clamp(2.15rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.hero-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 40rem;
+}
+
+.hero-media {
+  position: relative;
+  min-height: 300px;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  background: #08152f;
+}
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.hero-media-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(6, 16, 36, 0.82), transparent 55%);
+  pointer-events: none;
+}
+.hero-media-caption {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #e2e8f0;
+}
+
+.landing-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+.landing-grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+.landing-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.landing-tutors-wrap {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.tutor-showcase-card {
+  border-radius: 1.25rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.tutor-showcase-card .tutor-img-box {
+  aspect-ratio: 1 / 1;
+  background: #0a1833;
+  overflow: hidden;
+}
+.tutor-showcase-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 56rem;
+  margin: 0 auto;
+}
+.faq-item {
+  border-radius: 0.85rem;
+  overflow: hidden;
+}
+.faq-trigger {
+  width: 100%;
+  padding: 1.1rem 1.5rem;
+  background: transparent;
+  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.faq-answer {
+  padding: 0 1.5rem 1.25rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.landing-footer {
+  border-top: 1px solid var(--border-hairline);
+  padding: 2.5rem 1.5rem;
+}
+.landing-footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Public Cert Verify Banner */
+.verify-banner {
+  max-width: 760px;
+  margin: 2rem auto 0;
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+}

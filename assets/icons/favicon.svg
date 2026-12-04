@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bkGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061024"/>
+      <stop offset="100%" stop-color="#11244a"/>
+    </linearGradient>
+    <linearGradient id="txtGrad" x1="12" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="60%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bkGrad)"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="800" font-size="22" fill="url(#txtGrad)">BK!</text>
+</svg>

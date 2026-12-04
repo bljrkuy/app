@@ -1,0 +1,41 @@
+/* Responsive Breakpoints (Mobile -> Tablet -> Desktop) */
+@media (min-width: 640px) {
+  .bk-top-notif {
+    right: auto;
+    width: 356px;
+  }
+  .bk-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .landing-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .landing-footer-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 768px) {
+  .landing-nav { display: flex; }
+  .app-content { padding: 2rem 2rem 3.5rem; }
+  .bk-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bk-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .landing-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .auth-layout {
+    grid-template-columns: 1fr 460px;
+    gap: 3rem;
+  }
+  .auth-aside { display: flex; }
+}
+
+@media (min-width: 1024px) {
+  .app-sidebar { display: flex; }
+  .mobile-menu-btn { display: none !important; }
+  .landing-hero {
+    grid-template-columns: 7fr 5fr;
+  }
+  .landing-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .landing-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .landing-tutors-wrap { grid-template-columns: 5fr 7fr; }
+  .bk-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bk-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .community-layout { grid-template-columns: 280px 1fr; }
+}

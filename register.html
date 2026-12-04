@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark-blue">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Akun — BelajarKuy</title>
+  <meta name="description" content="Buat akun BelajarKuy gratis menggunakan Google atau Email dan mulai belajar adaptif." />
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="/css/global.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/auth.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body class="auth-page">
+  <header class="auth-topbar">
+    <a href="/index.html" class="bk-row" style="gap:0.65rem;">
+      <span class="bkuy-logo bkuy-logo--md">
+        <span class="bkuy-letter bkuy-letter--b">B</span>
+        <span class="bkuy-letter bkuy-letter--k">K</span>
+        <span class="bkuy-letter bkuy-letter--u">U</span>
+        <span class="bkuy-letter bkuy-letter--y">Y</span>
+        <span class="bkuy-letter bkuy-letter--bang">!</span>
+      </span>
+      <span class="bk-text-muted" style="font-size:0.8rem;">No One Is Left Behind</span>
+    </a>
+    <div class="bk-row">
+      <a href="/index.html" class="bk-btn bk-btn--ghost bk-btn--sm">Beranda</a>
+      <a href="/login.html" class="bk-btn bk-btn--secondary bk-btn--sm">Masuk</a>
+    </div>
+  </header>
+
+  <main class="auth-container">
+    <div class="auth-layout">
+      <!-- Left Info -->
+      <aside class="auth-aside">
+        <span class="bk-badge bk-badge--emerald" style="width:fit-content;">Gratis Selamanya</span>
+        <h1 style="font-size:2.25rem;line-height:1.18;">Gabung Ribuan Pelajar yang Belajar Lebih Cerdas.</h1>
+        <p class="bk-text-secondary" style="line-height:1.7;">
+          Cukup buat akun sekali, dapatkan ID Kartu Pelajar digital BKUY!, Knowledge Vault pribadi, Tutor AI tanpa batas, dan akses komunitas belajar.
+        </p>
+        <div class="bk-card bk-stack" style="gap:0.65rem;">
+          <div class="bk-row" style="font-size:0.86rem;">
+            <span class="bk-badge">XP</span>
+            <span>Mulai dari diagnostik personal untuk menyesuaikan gaya belajarmu.</span>
+          </div>
+          <div class="bk-row" style="font-size:0.86rem;">
+            <span class="bk-badge bk-badge--amber">ID</span>
+            <span>Username unik dicek real-time agar tidak ada duplikat akun.</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Register Card -->
+      <section class="auth-card bk-surface bk-stack">
+        <div>
+          <h2 style="font-size:1.5rem;">Buat Akun BelajarKuy</h2>
+          <p class="bk-text-muted" style="font-size:0.84rem;margin-top:0.25rem;">
+            Daftar cepat dengan Google atau isi formulir pendaftaran di bawah.
+          </p>
+        </div>
+
+        <div id="register-alert" class="hidden"></div>
+
+        <!-- Google Register -->
+        <div id="google-register-section" class="bk-stack" style="gap:0.5rem;">
+          <div id="gis-reg-container" class="hidden"></div>
+          <button type="button" id="google-register-btn" class="auth-google-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+            <span>Daftar dengan Google</span>
+          </button>
+        </div>
+
+        <div class="auth-divider">atau daftar manual dengan email</div>
+
+        <form id="register-form" class="bk-stack" novalidate>
+          <div>
+            <label class="bk-label" for="reg-name">Nama Lengkap</label>
+            <input id="reg-name" name="displayName" type="text" class="bk-input" placeholder="Contoh: Raka Pratama" required />
+          </div>
+
+          <div>
+            <label class="bk-label" for="reg-username">Username Unik</label>
+            <input id="reg-username" name="username" type="text" class="bk-input" placeholder="contoh: raka_pratama" autocomplete="username" required />
+            <div class="bk-text-muted" style="font-size:0.72rem;margin-top:0.25rem;">3&ndash;32 karakter: huruf kecil, angka, titik, garis bawah, atau strip.</div>
+          </div>
+
+          <div>
+            <label class="bk-label" for="reg-email">Alamat Email</label>
+            <input id="reg-email" name="email" type="email" class="bk-input" placeholder="nama@email.com" autocomplete="email" required />
+          </div>
+
+          <div>
+            <label class="bk-label" for="reg-password">Kata Sandi</label>
+            <div class="auth-password-wrap">
+              <input id="reg-password" name="password" type="password" class="bk-input" placeholder="Minimal 6 karakter" autocomplete="new-password" style="padding-right:2.6rem;" required />
+              <button type="button" id="toggle-reg-pw" class="auth-password-toggle" aria-label="Tampilkan kata sandi"></button>
+            </div>
+          </div>
+
+          <div>
+            <label class="bk-label" for="reg-confirm">Konfirmasi Kata Sandi</label>
+            <input id="reg-confirm" name="confirmPassword" type="password" class="bk-input" placeholder="Ulangi kata sandi" autocomplete="new-password" required />
+          </div>
+
+          <button type="submit" id="register-submit-btn" class="bk-btn bk-btn--primary bk-btn--lg" style="width:100%;">
+            Buat Akun Sekarang
+          </button>
+        </form>
+
+        <div style="text-align:center;font-size:0.84rem;" class="bk-text-secondary">
+          Sudah punya akun?
+          <a href="/login.html" class="bk-text-cyan" style="font-weight:700;">Masuk Sekarang</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="modal-root"></div>
+  <div id="toast-stack" class="bk-toast-stack"></div>
+
+  <script type="module" src="/js/pages/register-page.js"></script>
+</body>
+</html>

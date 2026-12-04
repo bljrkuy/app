@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark-blue">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BelajarKuy — No One Is Left Behind</title>
+  <meta name="description" content="Platform belajar AI adaptif yang mengubah dokumen menjadi penjelasan jernih, kuis diagnostik, dan visualisasi konsep interaktif." />
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="/css/global.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/onboarding.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+</head>
+<body class="bk-canvas">
+  <div class="landing-shell" id="landing-shell">
+    <!-- Top Sticky Header -->
+    <header class="landing-header">
+      <div class="landing-header-inner">
+        <a href="/index.html" class="landing-brand" aria-label="BelajarKuy Beranda">
+          <span class="bkuy-logo bkuy-logo--md" aria-label="BKUY!">
+            <span class="bkuy-letter bkuy-letter--b">B</span>
+            <span class="bkuy-letter bkuy-letter--k">K</span>
+            <span class="bkuy-letter bkuy-letter--u">U</span>
+            <span class="bkuy-letter bkuy-letter--y">Y</span>
+            <span class="bkuy-letter bkuy-letter--bang">!</span>
+          </span>
+          <span class="bk-text-muted" style="font-size:0.75rem;font-weight:500;">BelajarKuy</span>
+        </a>
+
+        <nav class="landing-nav" aria-label="Navigasi Utama">
+          <a href="#cara-kerja">Cara Kerja</a>
+          <a href="#tutor-ai">Tutor AI</a>
+          <a href="#knowledge-vault">Knowledge Vault</a>
+          <a href="#ulasan">Ulasan</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="landing-header-actions">
+          <a href="/login.html" class="bk-btn bk-btn--ghost bk-btn--sm">Masuk</a>
+          <a href="/register.html" class="bk-btn bk-btn--primary bk-btn--sm">Mulai Gratis</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Public Certificate Verification Banner (shown if ?verifyCert=...) -->
+    <section id="verify-cert-banner" class="hidden" aria-live="polite" style="padding:0 1.25rem;">
+      <div class="verify-banner bk-card" id="verify-cert-card"></div>
+    </section>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="landing-section landing-hero">
+        <div class="bk-stack-lg" style="justify-content:center;">
+          <div class="hero-kicker">No One Is Left Behind — belajarkuy.id</div>
+          <h1 class="hero-title">
+            Ubah Materi Sulit Jadi <span class="bk-text-cyan">Paham Tuntas</span> dalam Hitungan Detik.
+          </h1>
+          <p class="hero-subtitle">
+            Unggah PDF, catatan kelas, foto buku, DOCX, PPTX, atau ketik topik apa pun. BelajarKuy memecah konsep rumit menjadi penjelasan sederhana, visualisasi kanvas interaktif, kuis adaptif, hingga debat logika bersama Tutor AI.
+          </p>
+          <div class="bk-row" style="gap:0.85rem;margin-top:0.25rem;">
+            <a href="/register.html" class="bk-btn bk-btn--primary bk-btn--lg">Daftar Gratis Sekarang</a>
+            <a href="/login.html" class="bk-btn bk-btn--secondary bk-btn--lg">Sudah Punya Akun</a>
+          </div>
+          <div class="bk-row" style="gap:1.25rem;margin-top:0.5rem;font-size:0.8rem;" id="hero-highlights">
+            <span class="bk-text-muted">SD &ndash; SMP &ndash; SMA &ndash; Perguruan Tinggi</span>
+            <span class="bk-text-muted">&bull;</span>
+            <span class="bk-text-muted">Gratis untuk Semua Pelajar</span>
+            <span class="bk-text-muted">&bull;</span>
+            <span class="bk-text-muted">Sertifikat Konsistensi 30 Hari</span>
+          </div>
+        </div>
+
+        <div class="hero-media bk-surface">
+          <img src="/assets/images/hero_learning_brain_1796183029054.jpg" alt="Ilustrasi BelajarKuy AI Brain" />
+          <div class="hero-media-overlay"></div>
+          <div class="hero-media-caption">
+            <span>BelajarKuy Intelligence Engine</span>
+            <span class="font-mono-tabular">Adaptive Learning v2</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem & Solution -->
+      <section class="landing-section landing-section--bordered">
+        <div class="landing-grid-2">
+          <div class="bk-card bk-stack">
+            <span class="bk-badge bk-badge--rose" style="width:fit-content;">Masalah Pelajar Modern</span>
+            <h2 style="font-size:1.5rem;">Materi menumpuk, hafalan cepat lupa, dan bingung tanya ke siapa.</h2>
+            <p class="bk-text-secondary" style="font-size:0.92rem;line-height:1.7;">
+              Membaca slide ratusan halaman tanpa peta konsep sering membuat otak kewalahan. Kuis yang soalnya itu-itu saja juga hanya melatih hafalan dangkal, bukan pemahaman akar konsep.
+            </p>
+          </div>
+          <div class="bk-card bk-stack" style="border-color:rgba(6,182,212,0.35);">
+            <span class="bk-badge bk-badge--emerald" style="width:fit-content;">Solusi BelajarKuy</span>
+            <h2 style="font-size:1.5rem;">Satu ruang kerja belajar adaptif, visual, dan menyatukan semua catatanmu.</h2>
+            <p class="bk-text-secondary" style="font-size:0.92rem;line-height:1.7;">
+              Setiap materi otomatis menjadi ringkasan terstruktur, diagram visual interaktif, flashcard hafalan, kuis beragam dengan wawasan tambahan, jadwal spaced repetition, serta ruang diskusi real-time lengkap dengan papan tulis realistis.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section id="cara-kerja" class="landing-section landing-section--bordered">
+        <div class="bk-stack" style="text-align:center;max-width:44rem;margin:0 auto 2.5rem;">
+          <span class="hero-kicker">4 Langkah Sederhana</span>
+          <h2 style="font-size:2rem;">Dari Dokumen Mentah ke Penguasaan Penuh</h2>
+        </div>
+        <div class="landing-grid-4">
+          <div class="bk-card bk-stack">
+            <span class="bk-badge" style="width:fit-content;">01 &bull; Unggah / Ketik</span>
+            <h3 style="font-size:1.1rem;">Masukkan Materi Apa Saja</h3>
+            <p class="bk-text-secondary" style="font-size:0.86rem;">PDF, DOCX, PPTX, Excel, gambar foto papan tulis, atau sekadar ketik topik belajar.</p>
+          </div>
+          <div class="bk-card bk-stack">
+            <span class="bk-badge" style="width:fit-content;">02 &bull; Pahami Visual</span>
+            <h3 style="font-size:1.1rem;">Penjelasan &amp; Kanvas Konsep</h3>
+            <p class="bk-text-secondary" style="font-size:0.86rem;">Dapatkan pembahasan mendalam, Mind Map, Smart Highlight, Flashcard, dan simulasi visual.</p>
+          </div>
+          <div class="bk-card bk-stack">
+            <span class="bk-badge" style="width:fit-content;">03 &bull; Uji &amp; Debat</span>
+            <h3 style="font-size:1.1rem;">Kuis Beragam &amp; AI Debate</h3>
+            <p class="bk-text-secondary" style="font-size:0.86rem;">Soal terus diperluas agar bebas hafalan pasif, plus latihan argumen Socratic bersama AI.</p>
+          </div>
+          <div class="bk-card bk-stack">
+            <span class="bk-badge" style="width:fit-content;">04 &bull; Konsisten</span>
+            <h3 style="font-size:1.1rem;">XP, Streak &amp; Sertifikat</h3>
+            <p class="bk-text-secondary" style="font-size:0.86rem;">Bangun streak harian, raih peringkat nasional, dan klaim Sertifikat Resmi terverifikasi QR.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Tutors Showcase -->
+      <section id="tutor-ai" class="landing-section landing-section--bordered">
+        <div class="landing-tutors-wrap">
+          <div class="bk-stack-lg">
+            <span class="hero-kicker">Pendamping Belajar AI</span>
+            <h2 style="font-size:2rem;">Belajar Bareng Tutor yang Sabar, Cerdas, dan Mengingat Progresmu</h2>
+            <p class="bk-text-secondary" style="line-height:1.7;">
+              Pilih gaya mengajar <strong>Bu Elina</strong> yang lembut dan sistematis, atau <strong>Kak Handi</strong> yang energik dengan analogi dunia nyata. Mendukung 7 mode belajar termasuk Voice Live Mode, Study Buddy, dan Peta Visual Konsep otomatis.
+            </p>
+            <div class="bk-row">
+              <a href="/register.html" class="bk-btn bk-btn--primary">Coba Tanya Tutor AI</a>
+            </div>
+          </div>
+
+          <div class="bk-grid-2">
+            <div class="tutor-showcase-card bk-card" style="padding:0;">
+              <div class="tutor-img-box">
+                <img src="/assets/images/tutor_bu_elina_1796183028939.jpg" alt="Bu Elina AI Tutor" />
+              </div>
+              <div style="padding:1.15rem;" class="bk-stack">
+                <h3 style="font-size:1.05rem;">Bu Elina</h3>
+                <p class="bk-text-secondary" style="font-size:0.82rem;">Guru Telaten &bull; Menjelaskan runtut langkah demi langkah tanpa terburu-buru.</p>
+              </div>
+            </div>
+            <div class="tutor-showcase-card bk-card" style="padding:0;">
+              <div class="tutor-img-box">
+                <img src="/assets/images/tutor_kak_handi_1796183029460.jpg" alt="Kak Handi AI Tutor" />
+              </div>
+              <div style="padding:1.15rem;" class="bk-stack">
+                <h3 style="font-size:1.05rem;">Kak Handi</h3>
+                <p class="bk-text-secondary" style="font-size:0.82rem;">Kakak Mentor &bull; Penuh analogi seru dan latihan pemecahan masalah cepat.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Knowledge Vault Showcase -->
+      <section id="knowledge-vault" class="landing-section landing-section--bordered">
+        <div class="landing-grid-2" style="align-items:center;">
+          <div class="hero-media bk-surface" style="min-height:280px;">
+            <img src="/assets/images/feature_knowledge_vault_1796183030140.jpg" alt="Knowledge Vault" />
+            <div class="hero-media-overlay"></div>
+            <div class="hero-media-caption">
+              <span>Semantic Knowledge Graph</span>
+              <span>Auto-Grouped Subjects</span>
+            </div>
+          </div>
+          <div class="bk-stack-lg">
+            <span class="hero-kicker">Gudang Pengetahuan Pribadi</span>
+            <h2 style="font-size:2rem;">Knowledge Vault &amp; Peta Konsep Pintar</h2>
+            <p class="bk-text-secondary" style="line-height:1.7;">
+              Semua dokumen, memo suara, dan catatanmu tersusun rapi dalam satu graf pengetahuan. Temukan kembali konsep lewat pencarian semantik cerdas, deteksi materi duplikat, serta evaluasi per mata pelajaran yang menyatukan sub-topik secara otomatis.
+            </p>
+            <div class="bk-row">
+              <a href="/register.html" class="bk-btn bk-btn--secondary">Bangun Vault Pertamamu</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Public Reviews Section -->
+      <section id="ulasan" class="landing-section landing-section--bordered">
+        <div class="bk-stack" style="text-align:center;max-width:44rem;margin:0 auto 2rem;">
+          <span class="hero-kicker">Suara Pelajar BelajarKuy</span>
+          <h2 style="font-size:2rem;">Apa Kata Mereka Setelah Mencoba BKUY!</h2>
+        </div>
+        <div id="public-reviews-grid" class="landing-grid-3">
+          <div class="bk-card bk-text-muted">Memuat ulasan komunitas...</div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="landing-section landing-section--bordered">
+        <div class="bk-stack" style="text-align:center;max-width:44rem;margin:0 auto 2rem;">
+          <span class="hero-kicker">Pertanyaan Umum</span>
+          <h2 style="font-size:2rem;">Hal yang Sering Ditanyakan</h2>
+        </div>
+        <div class="faq-list" id="landing-faq-list"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+      <div class="landing-footer-inner">
+        <div class="bk-row" style="gap:0.75rem;">
+          <span class="bkuy-logo bkuy-logo--sm">
+            <span class="bkuy-letter bkuy-letter--b">B</span>
+            <span class="bkuy-letter bkuy-letter--k">K</span>
+            <span class="bkuy-letter bkuy-letter--u">U</span>
+            <span class="bkuy-letter bkuy-letter--y">Y</span>
+            <span class="bkuy-letter bkuy-letter--bang">!</span>
+          </span>
+          <span>&copy; <span id="footer-year"></span> BelajarKuy (belajarkuy.id) &mdash; No One Is Left Behind.</span>
+        </div>
+        <div class="bk-row" style="gap:1.25rem;">
+          <button type="button" class="bk-btn bk-btn--ghost bk-btn--sm" data-policy="privacy">Kebijakan Privasi</button>
+          <button type="button" class="bk-btn bk-btn--ghost bk-btn--sm" data-policy="terms">Syarat &amp; Ketentuan</button>
+          <a href="https://www.instagram.com/belajarkuy.id/" target="_blank" rel="noopener noreferrer" class="bk-text-cyan" style="font-weight:600;">@belajarkuy.id</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-stack" class="bk-toast-stack"></div>
+
+  <script type="module" src="/js/pages/landing-page.js"></script>
+</body>
+</html>
