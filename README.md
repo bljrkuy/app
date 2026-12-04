@@ -32,3 +32,6 @@ Rekonstruksi penuh dengan **100% kesetaraan fitur & visual (feature parity)** da
    npm start
    ```
 5. Buka browser ke `http://localhost:3000`.
+
+> **Catatan Hosting**: Seluruh path CSS, aset gambar, ikon, halaman HTML, dan ES Module menggunakan path relatif (`./css/...`, `./js/...`, `./assets/...`) sehingga tampilan CSS & desain tetap termuat sempurna baik di `http://localhost:3000` maupun di subpath hosting (seperti GitHub Pages). Untuk menjalankan endpoint API lokal (`api/*.js`), login/register, database JSON, dan Gemini AI, pastikan server Node.js (`npm start`) aktif.
+

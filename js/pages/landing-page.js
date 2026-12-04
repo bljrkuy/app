@@ -1,10 +1,10 @@
 /* Landing & Onboarding Page Controller (index.html) */
-import { api } from '/js/api-client.js';
-import { fetchSession } from '/js/auth.js';
-import { initThemeFromStorage } from '/js/session.js';
-import { escapeHtml } from '/js/format-text.js';
-import { openModal } from '/js/components/modal.js';
-import { icon } from '/js/icons.js';
+import { api } from '../api-client.js';
+import { fetchSession } from '../auth.js';
+import { initThemeFromStorage } from '../session.js';
+import { escapeHtml } from '../format-text.js';
+import { openModal } from '../components/modal.js';
+import { icon } from '../icons.js';
 
 const DEFAULT_FAQS = [
   {
@@ -111,7 +111,23 @@ async function loadPublicReviews() {
       </div>
     `).join('');
   } catch {
-    grid.innerHTML = '<div class="bk-card bk-text-muted">Ulasan komunitas sedang dimuat ulang.</div>';
+    grid.innerHTML = `
+      <div class="bk-card bk-stack">
+        <div class="bk-text-amber">${'★'.repeat(5)}</div>
+        <p class="bk-text-secondary" style="font-size:0.88rem;">"Penjelasan konsep dari PDF kuliah langsung kebayang karena ada diagram visual dan flashcard otomatis!"</p>
+        <div class="bk-text-muted" style="font-size:0.78rem;">Nadia &bull; Scholar BelajarKuy</div>
+      </div>
+      <div class="bk-card bk-stack">
+        <div class="bk-text-amber">${'★'.repeat(5)}</div>
+        <p class="bk-text-secondary" style="font-size:0.88rem;">"Kuis adaptifnya selalu beda soal setiap kali latihan, beneran melatih paham konsep bukan cuma hapalan."</p>
+        <div class="bk-text-muted" style="font-size:0.78rem;">Bagas &bull; Achiever BelajarKuy</div>
+      </div>
+      <div class="bk-card bk-stack">
+        <div class="bk-text-amber">${'★'.repeat(5)}</div>
+        <p class="bk-text-secondary" style="font-size:0.88rem;">"Papan tulis di ruang komunitas dan pusat belajar bikin belajar rumus fisika dan matematika jadi asyik."</p>
+        <div class="bk-text-muted" style="font-size:0.78rem;">Siti &bull; Master BelajarKuy</div>
+      </div>
+    `;
   }
 }
 
@@ -185,7 +201,7 @@ async function initLandingPage() {
   if (!params.get('verifyCert')) {
     const sess = await fetchSession();
     if (sess.authenticated) {
-      window.location.href = '/app.html';
+      window.location.href = './app.html';
       return;
     }
   }

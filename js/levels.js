@@ -1,5 +1,5 @@
 /* Levels, Badge Catalog, and Subject Channels */
-import { APP_CONFIG } from '/config/app-config.js';
+import { APP_CONFIG } from '../config/app-config.js';
 
 export const LEVELS = [
   { name: 'Beginner', minXp: 0, maxXp: 199 },

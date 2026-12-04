@@ -1,12 +1,12 @@
 /* Beranda (Main Dashboard) + Daily Reward + Announcements, FAQ & Interactive Feature Poll */
-import { api } from '/js/api-client.js';
-import { claimDailyReward } from '/js/database.js';
-import { cleanReadableText, escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { getLevelForXp, LEVELS } from '/js/levels.js';
-import { navigateTo } from '/js/router.js';
-import { state } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
+import { api } from '../api-client.js';
+import { claimDailyReward } from '../database.js';
+import { cleanReadableText, escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { getLevelForXp, LEVELS } from '../levels.js';
+import { navigateTo } from '../router.js';
+import { state } from '../session.js';
+import { showToast } from '../components/toast.js';
 
 function getTodayKey() {
   const now = new Date();

@@ -1,11 +1,11 @@
 /* AI Tutor — 4 Personas, 7 Modes, Session History, Document Context, AI Memory, Live Voice, Visual Canvas */
-import { api } from '/js/api-client.js';
-import { awardLearningXp, createMemory, deleteMemory } from '/js/database.js';
-import { escapeHtml, formatInlineRichHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { setState, state } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
-import { mountVisualConceptCanvas, renderVisualCanvasShellHtml } from '/js/features/visual-canvas.js';
+import { api } from '../api-client.js';
+import { awardLearningXp, createMemory, deleteMemory } from '../database.js';
+import { escapeHtml, formatInlineRichHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { setState, state } from '../session.js';
+import { showToast } from '../components/toast.js';
+import { mountVisualConceptCanvas, renderVisualCanvasShellHtml } from './visual-canvas.js';
 
 const PERSONAS = [
   { id: 'bu_elina', name: 'Bu Elina', role: 'Guru Sabar & Terstruktur', desc: 'Menjelaskan pelan langkah demi langkah dengan contoh hangat.' },

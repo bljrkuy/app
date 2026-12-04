@@ -2,7 +2,7 @@
 
 export const CERTIFICATE_CANVAS_WIDTH = 1600;
 export const CERTIFICATE_CANVAS_HEIGHT = 1130;
-export const CERTIFICATE_SEAL_IMAGE = '/assets/images/certificate_seal_emblem_1796183029991.jpg';
+export const CERTIFICATE_SEAL_IMAGE = './assets/images/certificate_seal_emblem_1796183029991.jpg';
 
 const BKUY_CANVAS_LETTERS = [
   { char: 'B', c1: '#60a5fa', c2: '#67e8f9' },

@@ -1,6 +1,6 @@
 /* Interactive BelajarKuy Official Digital Student Card + High-Res PNG Export */
-import { escapeHtml } from '/js/format-text.js';
-import { getProfileTheme } from '/js/profile-themes.js';
+import { escapeHtml } from '../format-text.js';
+import { getProfileTheme } from '../profile-themes.js';
 
 export const STUDENT_CARD_PRESETS = [
   { id: 'navy', label: 'Navy Blue', bg: 'linear-gradient(135deg, #07142b 0%, #0f2952 58%, #0a1b38 100%)', accent: '#38bdf8', badgeBg: 'rgba(56,189,248,0.18)' },

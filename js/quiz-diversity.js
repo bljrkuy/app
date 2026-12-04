@@ -1,5 +1,5 @@
 /* Quiz Question Diversity & Wawasan Tambahan Splitter */
-import { resolveUnifiedSubject } from '/js/subject-grouping.js';
+import { resolveUnifiedSubject } from './subject-grouping.js';
 
 function normalizeTopicKey(text) {
   return String(text || '')

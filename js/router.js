@@ -1,6 +1,6 @@
 /* Client Route Navigation Controller for app.html */
-import { setState, state } from '/js/session.js';
-import { isAdminUser } from '/js/auth.js';
+import { setState, state } from './session.js';
+import { isAdminUser } from './auth.js';
 
 export const ROUTES = [
   { id: 'beranda', label: 'Beranda', icon: 'home' },

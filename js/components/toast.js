@@ -1,6 +1,6 @@
 /* Bottom-Right Toast Stack */
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
 
 export function showToast(message, type = 'info', durationMs = 4200) {
   const stack = document.getElementById('toast-stack');

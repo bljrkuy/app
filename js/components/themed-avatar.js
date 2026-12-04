@@ -1,6 +1,6 @@
 /* Themed Profile Avatar Ring & Badge Component */
-import { escapeHtml } from '/js/format-text.js';
-import { getProfileTheme } from '/js/profile-themes.js';
+import { escapeHtml } from '../format-text.js';
+import { getProfileTheme } from '../profile-themes.js';
 
 export function renderThemedAvatar({
   displayName = 'Pelajar',

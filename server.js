@@ -44,6 +44,14 @@ app.use('/js', express.static(path.join(__dirname, 'js')));
 app.use('/assets', express.static(path.join(__dirname, 'assets')));
 app.use('/config', express.static(path.join(__dirname, 'config')));
 
+app.use((req, res, next) => {
+  if (req.method === 'GET' && /^\/(login|register|app)\/$/.test(req.path)) {
+    res.redirect(301, req.path.slice(0, -1));
+    return;
+  }
+  next();
+});
+
 app.get('/', (_req, res) => res.sendFile(path.join(__dirname, 'index.html')));
 app.get('/index.html', (_req, res) => res.sendFile(path.join(__dirname, 'index.html')));
 app.get('/login', (_req, res) => res.sendFile(path.join(__dirname, 'login.html')));

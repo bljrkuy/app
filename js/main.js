@@ -1,31 +1,31 @@
 /* Main Application Entry Orchestrator (app.html) */
-import { fetchSession, isAdminUser, logoutAccount, resendVerificationEmail, verifyEmailToken } from '/js/auth.js';
-import { bootstrapWorkspace } from '/js/database.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { syncRouteFromHash } from '/js/router.js';
-import { initThemeFromStorage, setState, state, subscribe } from '/js/session.js';
-import { renderLogoHtml } from '/js/components/logo.js';
-import { bindNavbarEvents, renderNavbarHtml } from '/js/components/navbar.js';
-import { startFloatingNotifications, stopFloatingNotifications } from '/js/components/notifications.js';
-import { bindSidebarEvents, renderSidebarHtml } from '/js/components/sidebar.js';
-import { showToast } from '/js/components/toast.js';
+import { fetchSession, isAdminUser, logoutAccount, resendVerificationEmail, verifyEmailToken } from './auth.js';
+import { bootstrapWorkspace } from './database.js';
+import { escapeHtml } from './format-text.js';
+import { icon } from './icons.js';
+import { syncRouteFromHash } from './router.js';
+import { initThemeFromStorage, setState, state, subscribe } from './session.js';
+import { renderLogoHtml } from './components/logo.js';
+import { bindNavbarEvents, renderNavbarHtml } from './components/navbar.js';
+import { startFloatingNotifications, stopFloatingNotifications } from './components/notifications.js';
+import { bindSidebarEvents, renderSidebarHtml } from './components/sidebar.js';
+import { showToast } from './components/toast.js';
 
-import { mountAdmin, renderAdminHtml } from '/js/features/admin.js';
-import { mountAiTutor, renderAiTutorHtml } from '/js/features/ai-tutor.js';
-import { mountAnalytics, renderAnalyticsHtml } from '/js/features/analytics.js';
-import { mountCertificates, renderCertificatesHtml } from '/js/features/certificates.js';
-import { mountCommunity, renderCommunityHtml } from '/js/features/community.js';
-import { mountDashboard, renderDashboardHtml } from '/js/features/dashboard.js';
-import { mountDebate, renderDebateHtml } from '/js/features/debate.js';
-import { mountLeaderboard, renderLeaderboardHtml } from '/js/features/leaderboard.js';
-import { mountLearning, renderLearningHtml } from '/js/features/learning.js';
-import { mountOnboardingGate, renderOnboardingGateHtml } from '/js/features/onboarding.js';
-import { mountProfile, mountSettings, renderProfileHtml, renderSettingsHtml } from '/js/features/profile.js';
-import { mountQuiz, renderQuizHtml } from '/js/features/quiz.js';
-import { mountReview, renderReviewHtml } from '/js/features/review.js';
-import { mountScheduler, renderSchedulerHtml } from '/js/features/scheduler.js';
-import { mountVault, renderVaultHtml } from '/js/features/vault.js';
+import { mountAdmin, renderAdminHtml } from './features/admin.js';
+import { mountAiTutor, renderAiTutorHtml } from './features/ai-tutor.js';
+import { mountAnalytics, renderAnalyticsHtml } from './features/analytics.js';
+import { mountCertificates, renderCertificatesHtml } from './features/certificates.js';
+import { mountCommunity, renderCommunityHtml } from './features/community.js';
+import { mountDashboard, renderDashboardHtml } from './features/dashboard.js';
+import { mountDebate, renderDebateHtml } from './features/debate.js';
+import { mountLeaderboard, renderLeaderboardHtml } from './features/leaderboard.js';
+import { mountLearning, renderLearningHtml } from './features/learning.js';
+import { mountOnboardingGate, renderOnboardingGateHtml } from './features/onboarding.js';
+import { mountProfile, mountSettings, renderProfileHtml, renderSettingsHtml } from './features/profile.js';
+import { mountQuiz, renderQuizHtml } from './features/quiz.js';
+import { mountReview, renderReviewHtml } from './features/review.js';
+import { mountScheduler, renderSchedulerHtml } from './features/scheduler.js';
+import { mountVault, renderVaultHtml } from './features/vault.js';
 
 const appRoot = document.getElementById('app-root');
 let currentRoute = null;
@@ -190,7 +190,7 @@ async function initApp() {
   initThemeFromStorage();
   const sess = await fetchSession();
   if (!sess.authenticated || !sess.user) {
-    window.location.href = '/login.html';
+    window.location.href = './login.html';
     return;
   }
 
@@ -229,7 +229,7 @@ initApp().catch((err) => {
         <div class="bk-text-cyan">${icon('sparkles', 28)}</div>
         <h2>Gagal Memuat Aplikasi</h2>
         <p class="bk-text-secondary" style="font-size:0.86rem;">${escapeHtml(err instanceof Error ? err.message : 'Terjadi kendala saat menghubungkan ke server lokal.')}</p>
-        <a href="/login.html" class="bk-btn bk-btn--primary">Kembali ke Halaman Masuk</a>
+        <a href="./login.html" class="bk-btn bk-btn--primary">Kembali ke Halaman Masuk</a>
       </div>
     </div>
   `;

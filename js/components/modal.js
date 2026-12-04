@@ -1,6 +1,6 @@
 /* Reusable Modal System */
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
 
 let activeCleanup = null;
 

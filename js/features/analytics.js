@@ -1,11 +1,11 @@
 /* Analisis Belajar — Unified Subjects Accordion, Interactive SubjectEvaluationCanvas, Quiz Chart & AI Report */
-import { api } from '/js/api-client.js';
-import { escapeHtml, formatInlineRichHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { state } from '/js/session.js';
-import { resolveUnifiedSubject } from '/js/subject-grouping.js';
-import { showToast } from '/js/components/toast.js';
-import { mountSubjectEvalCanvas, renderSubjectEvalContainerHtml } from '/js/features/subject-eval-canvas.js';
+import { api } from '../api-client.js';
+import { escapeHtml, formatInlineRichHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { state } from '../session.js';
+import { resolveUnifiedSubject } from '../subject-grouping.js';
+import { showToast } from '../components/toast.js';
+import { mountSubjectEvalCanvas, renderSubjectEvalContainerHtml } from './subject-eval-canvas.js';
 
 const EVAL_PREFS_KEY = 'bkuy_subject_eval_prefs_v1';
 

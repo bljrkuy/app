@@ -1,9 +1,9 @@
 /* Bounded Anti-Overflow Visual Concept Canvas + Context-Aware Topic/Question Inference */
-import { api } from '/js/api-client.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { state } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
+import { api } from '../api-client.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { state } from '../session.js';
+import { showToast } from '../components/toast.js';
 
 function clamp(v, min, max) {
   return max < min ? min : Math.max(min, Math.min(max, v));

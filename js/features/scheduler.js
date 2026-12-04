@@ -1,9 +1,9 @@
 /* Jadwal & Kalender Spaced Repetition + Daily Reminder Preferences */
-import { createSchedule, deleteSchedule, toggleSchedule, updatePrivateInfo } from '/js/database.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { state } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
+import { createSchedule, deleteSchedule, toggleSchedule, updatePrivateInfo } from '../database.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { state } from '../session.js';
+import { showToast } from '../components/toast.js';
 
 function addDaysIso(days) {
   const d = new Date(Date.now() + days * 86_400_000);

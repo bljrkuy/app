@@ -1,12 +1,12 @@
 /* Knowledge Vault — Semantic Search, Interactive SVG Concept Graph, Duplicate Detector, Voice Memo STT & Notes */
-import { api } from '/js/api-client.js';
-import { deleteDocument, deleteNote, saveNote } from '/js/database.js';
-import { cleanReadableText, escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { navigateTo } from '/js/router.js';
-import { state } from '/js/session.js';
-import { openModal, closeModal } from '/js/components/modal.js';
-import { showToast } from '/js/components/toast.js';
+import { api } from '../api-client.js';
+import { deleteDocument, deleteNote, saveNote } from '../database.js';
+import { cleanReadableText, escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { navigateTo } from '../router.js';
+import { state } from '../session.js';
+import { openModal, closeModal } from '../components/modal.js';
+import { showToast } from '../components/toast.js';
 
 function jaccardSimilarity(a, b) {
   const wordsA = new Set(String(a || '').toLowerCase().split(/\W+/).filter((w) => w.length > 3));

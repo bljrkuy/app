@@ -1,10 +1,10 @@
 /* AI Socratic Debate Arena — Tan Malaka & Kak Arkan */
-import { api } from '/js/api-client.js';
-import { awardLearningXp } from '/js/database.js';
-import { escapeHtml, formatInlineRichHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { state } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
+import { api } from '../api-client.js';
+import { awardLearningXp } from '../database.js';
+import { escapeHtml, formatInlineRichHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { state } from '../session.js';
+import { showToast } from '../components/toast.js';
 
 const PRESET_TOPICS = [
   'Penggunaan AI generatif di sekolah sebaiknya diwajibkan sebagai alat bantu belajar kritis',

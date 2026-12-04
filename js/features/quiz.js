@@ -1,12 +1,12 @@
 /* Adaptive Quiz Module — Anti-Repeat Question Diversity + Expand Knowledge + Diagnostic Evaluation + Question Visuals */
-import { api } from '/js/api-client.js';
-import { awardLearningXp, completeQuizRecord, createQuizRecord } from '/js/database.js';
-import { cleanReadableText, escapeHtml, formatInlineRichHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { collectPreviousQuestionsForTopic, splitExplanationAndInsight } from '/js/quiz-diversity.js';
-import { state } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
-import { inferVisualSceneFromTopic, mountVisualConceptCanvas, renderVisualCanvasShellHtml } from '/js/features/visual-canvas.js';
+import { api } from '../api-client.js';
+import { awardLearningXp, completeQuizRecord, createQuizRecord } from '../database.js';
+import { cleanReadableText, escapeHtml, formatInlineRichHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { collectPreviousQuestionsForTopic, splitExplanationAndInsight } from '../quiz-diversity.js';
+import { state } from '../session.js';
+import { showToast } from '../components/toast.js';
+import { inferVisualSceneFromTopic, mountVisualConceptCanvas, renderVisualCanvasShellHtml } from './visual-canvas.js';
 
 export function renderQuizHtml() {
   return `<div id="quiz-module-root"></div>`;

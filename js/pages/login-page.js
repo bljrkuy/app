@@ -6,12 +6,12 @@ import {
   requestForgotPassword,
   submitResetPassword,
   verifyEmailToken,
-} from '/js/auth.js';
-import { initThemeFromStorage } from '/js/session.js';
-import { escapeHtml } from '/js/format-text.js';
-import { openModal, closeModal } from '/js/components/modal.js';
-import { showToast } from '/js/components/toast.js';
-import { icon } from '/js/icons.js';
+} from '../auth.js';
+import { initThemeFromStorage } from '../session.js';
+import { escapeHtml } from '../format-text.js';
+import { openModal, closeModal } from '../components/modal.js';
+import { showToast } from '../components/toast.js';
+import { icon } from '../icons.js';
 
 function showAlert(message, type = 'error') {
   const box = document.getElementById('login-alert');
@@ -54,7 +54,7 @@ function openForgotPasswordModal() {
           resBox.className = 'auth-success-box';
           resBox.innerHTML = `${escapeHtml(res.message)}${
             res.devResetToken
-              ? `<div style="margin-top:0.5rem;"><a href="/login.html?reset=${encodeURIComponent(res.devResetToken)}" class="bk-text-cyan" style="font-weight:700;text-decoration:underline;">Buka Reset Token Lokal Sekarang</a></div>`
+              ? `<div style="margin-top:0.5rem;"><a href="./login.html?reset=${encodeURIComponent(res.devResetToken)}" class="bk-text-cyan" style="font-weight:700;text-decoration:underline;">Buka Reset Token Lokal Sekarang</a></div>`
               : ''
           }`;
         } catch (err) {
@@ -103,7 +103,7 @@ async function initLoginPage() {
 
   const sess = await fetchSession();
   if (sess.authenticated) {
-    window.location.href = '/app.html';
+    window.location.href = './app.html';
     return;
   }
 
@@ -145,7 +145,7 @@ async function initLoginPage() {
     gisContainerEl: document.getElementById('gis-button-container'),
     onSuccess: () => {
       showToast('Berhasil masuk dengan Google!', 'success');
-      window.location.href = '/app.html';
+      window.location.href = './app.html';
     },
     onError: (msg) => showAlert(msg, 'error'),
   });
@@ -169,7 +169,7 @@ async function initLoginPage() {
     submitBtn.textContent = 'Memeriksa akun...';
     try {
       await loginWithPassword({ identifier, password, rememberMe });
-      window.location.href = '/app.html';
+      window.location.href = './app.html';
     } catch (err) {
       showAlert(err instanceof Error ? err.message : 'Gagal masuk ke akun.');
       submitBtn.disabled = false;

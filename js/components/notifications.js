@@ -1,10 +1,10 @@
 /* Top-Left Wavy Floating Notifications: CEO Daily Greeting (4x/day, 3s) & Instagram Follow Prompt (5s, hidden for Admin) */
-import { APP_CONFIG } from '/config/app-config.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { playLearningSound } from '/js/sound.js';
-import { isAdminUser } from '/js/auth.js';
-import { state } from '/js/session.js';
+import { APP_CONFIG } from '../../config/app-config.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { playLearningSound } from '../sound.js';
+import { isAdminUser } from '../auth.js';
+import { state } from '../session.js';
 
 const CEO_GREETING_STORAGE_KEY = 'bkuy_ceo_greeting_v1';
 const FOLLOW_DISMISS_SESSION_KEY = 'bkuy_ig_prompt_dismissed';

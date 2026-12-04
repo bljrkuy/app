@@ -1,11 +1,11 @@
 /* App Sidebar & Mobile Drawer */
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { isAdminUser, logoutAccount } from '/js/auth.js';
-import { navigateTo, ROUTES } from '/js/router.js';
-import { setState, state } from '/js/session.js';
-import { renderLogoHtml } from '/js/components/logo.js';
-import { renderThemedAvatar } from '/js/components/themed-avatar.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { isAdminUser, logoutAccount } from '../auth.js';
+import { navigateTo, ROUTES } from '../router.js';
+import { setState, state } from '../session.js';
+import { renderLogoHtml } from './logo.js';
+import { renderThemedAvatar } from './themed-avatar.js';
 
 function renderNavList(collapsed = false) {
   const isAdmin = isAdminUser(state.user);

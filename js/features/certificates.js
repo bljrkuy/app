@@ -1,17 +1,17 @@
 /* Sertifikat Resmi — Eligibility Tracker, Claim Official Certificate, High-Res Canvas Preview, PNG/PDF/Print & Public Verifier */
-import { APP_CONFIG } from '/config/app-config.js';
-import { api } from '/js/api-client.js';
-import { isAdminUser } from '/js/auth.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { setState, state } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
+import { APP_CONFIG } from '../../config/app-config.js';
+import { api } from '../api-client.js';
+import { isAdminUser } from '../auth.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { setState, state } from '../session.js';
+import { showToast } from '../components/toast.js';
 import {
   downloadCertificatePdf,
   downloadCertificatePng,
   printCertificateCanvas,
   renderCertificateCanvas,
-} from '/js/features/certificate-canvas.js';
+} from './certificate-canvas.js';
 
 export function renderCertificatesHtml() {
   return `<div id="certificates-module-root"></div>`;
@@ -29,7 +29,7 @@ export function mountCertificates(containerEl) {
     if (!canvas || !cert) return;
     let qrDataUrl = '';
     try {
-      const verifyUrl = `${window.location.origin}/index.html?verifyCert=${encodeURIComponent(cert.certId)}`;
+      const verifyUrl = new URL(`./index.html?verifyCert=${encodeURIComponent(cert.certId)}`, window.location.href).href;
       const qrRes = await api.post('/api/certificates/qr', { url: verifyUrl });
       qrDataUrl = qrRes.dataUrl || '';
     } catch {}

@@ -1,21 +1,21 @@
 /* Profil & Kartu Pelajar + 17-Theme Profile Shop + Pengaturan (Themes, Sound, Privacy, Password, Export, Delete) */
-import { APP_CONFIG } from '/config/app-config.js';
-import { changePassword, deleteOwnAccount, isAdminUser } from '/js/auth.js';
+import { APP_CONFIG } from '../../config/app-config.js';
+import { changePassword, deleteOwnAccount, isAdminUser } from '../auth.js';
 import {
   equipOrBuyProfileTheme,
   exportAllPersonalData,
   updatePrivateInfo,
   updateProfile,
-} from '/js/database.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { BADGE_CATALOG } from '/js/levels.js';
-import { PROFILE_THEMES } from '/js/profile-themes.js';
-import { applyTheme, state } from '/js/session.js';
-import { openModal, closeModal } from '/js/components/modal.js';
-import { downloadStudentCardPng, renderStudentCardHtml, STUDENT_CARD_PRESETS } from '/js/components/student-card.js';
-import { showToast } from '/js/components/toast.js';
-import { hydrateThemeCanvases } from '/js/features/theme-canvas.js';
+} from '../database.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { BADGE_CATALOG } from '../levels.js';
+import { PROFILE_THEMES } from '../profile-themes.js';
+import { applyTheme, state } from '../session.js';
+import { openModal, closeModal } from '../components/modal.js';
+import { downloadStudentCardPng, renderStudentCardHtml, STUDENT_CARD_PRESETS } from '../components/student-card.js';
+import { showToast } from '../components/toast.js';
+import { hydrateThemeCanvases } from './theme-canvas.js';
 
 export function renderProfileHtml() {
   return `<div id="profile-module-root"></div>`;
@@ -364,7 +364,7 @@ export function mountSettings(containerEl) {
             }
             try {
               await deleteOwnAccount();
-              window.location.href = '/index.html';
+              window.location.href = './index.html';
             } catch (err) {
               showToast(err instanceof Error ? err.message : 'Gagal menghapus akun.', 'error');
             }

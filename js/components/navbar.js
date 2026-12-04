@@ -1,11 +1,11 @@
 /* Top App Navbar with Theme Switcher & Notification Center Popover */
-import { APP_CONFIG } from '/config/app-config.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { getRouteMeta, navigateTo } from '/js/router.js';
-import { applyTheme, setState, state } from '/js/session.js';
-import { markNotificationRead, updateProfile } from '/js/database.js';
-import { renderThemedAvatar } from '/js/components/themed-avatar.js';
+import { APP_CONFIG } from '../../config/app-config.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { getRouteMeta, navigateTo } from '../router.js';
+import { applyTheme, setState, state } from '../session.js';
+import { markNotificationRead, updateProfile } from '../database.js';
+import { renderThemedAvatar } from './themed-avatar.js';
 
 let activePopover = null; // 'notifications' | 'theme' | null
 

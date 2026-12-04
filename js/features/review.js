@@ -1,11 +1,11 @@
 /* Ulasan & Saran — Public Community Reviews + Secret Letter to Admin */
-import { api } from '/js/api-client.js';
-import { isAdminUser } from '/js/auth.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { state } from '/js/session.js';
-import { openModal, closeModal } from '/js/components/modal.js';
-import { showToast } from '/js/components/toast.js';
+import { api } from '../api-client.js';
+import { isAdminUser } from '../auth.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { state } from '../session.js';
+import { openModal, closeModal } from '../components/modal.js';
+import { showToast } from '../components/toast.js';
 
 export function renderReviewHtml() {
   return `<div id="review-module-root"></div>`;

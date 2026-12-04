@@ -1,12 +1,12 @@
 /* Realistic Classroom Whiteboard & Blackboard Modal (Usable in Learning Center & Community) */
-import { api } from '/js/api-client.js';
-import { saveNote } from '/js/database.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { playLearningSound } from '/js/sound.js';
-import { state } from '/js/session.js';
-import { openModal, closeModal } from '/js/components/modal.js';
-import { showToast } from '/js/components/toast.js';
+import { api } from '../api-client.js';
+import { saveNote } from '../database.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { playLearningSound } from '../sound.js';
+import { state } from '../session.js';
+import { openModal, closeModal } from '../components/modal.js';
+import { showToast } from '../components/toast.js';
 
 const PEN_COLORS = [
   { value: '#0f172a', darkValue: '#f8fafc', name: 'Hitam / Putih' },

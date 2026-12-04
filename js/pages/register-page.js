@@ -3,10 +3,10 @@ import {
   fetchSession,
   initGoogleAuthWidget,
   registerAccount,
-} from '/js/auth.js';
-import { initThemeFromStorage } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
-import { icon } from '/js/icons.js';
+} from '../auth.js';
+import { initThemeFromStorage } from '../session.js';
+import { showToast } from '../components/toast.js';
+import { icon } from '../icons.js';
 
 function showAlert(message, type = 'error') {
   const box = document.getElementById('register-alert');
@@ -25,7 +25,7 @@ async function initRegisterPage() {
 
   const sess = await fetchSession();
   if (sess.authenticated) {
-    window.location.href = '/app.html';
+    window.location.href = './app.html';
     return;
   }
 
@@ -51,7 +51,7 @@ async function initRegisterPage() {
     gisContainerEl: document.getElementById('gis-reg-container'),
     onSuccess: () => {
       showToast('Akun Google berhasil terdaftar!', 'success');
-      window.location.href = '/app.html';
+      window.location.href = './app.html';
     },
     onError: (msg) => showAlert(msg, 'error'),
   });
@@ -94,7 +94,7 @@ async function initRegisterPage() {
     try {
       await registerAccount({ displayName, username, email, password, confirmPassword });
       showToast('Pendaftaran berhasil! Selamat datang di BelajarKuy.', 'success');
-      window.location.href = '/app.html';
+      window.location.href = './app.html';
     } catch (err) {
       showAlert(err instanceof Error ? err.message : 'Gagal mendaftarkan akun.');
       submitBtn.disabled = false;

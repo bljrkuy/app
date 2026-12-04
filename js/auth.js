@@ -1,8 +1,8 @@
 /* Authentication & Google OAuth Client Controller */
-import { api, clearStoredToken, getStoredToken, setStoredToken } from '/js/api-client.js';
-import { applyTheme, setState, state } from '/js/session.js';
-import { openModal, closeModal } from '/js/components/modal.js';
-import { escapeHtml } from '/js/format-text.js';
+import { api, clearStoredToken, getStoredToken, setStoredToken } from './api-client.js';
+import { applyTheme, setState, state } from './session.js';
+import { openModal, closeModal } from './components/modal.js';
+import { escapeHtml } from './format-text.js';
 
 export async function fetchSession() {
   try {
@@ -77,7 +77,7 @@ export async function loginWithGoogleLocalDev(email, displayName) {
   return res;
 }
 
-export async function logoutAccount(redirectTo = '/login.html') {
+export async function logoutAccount(redirectTo = './login.html') {
   try {
     await api.post('/api/auth/logout', {});
   } catch {

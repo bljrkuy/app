@@ -1,6 +1,6 @@
 /* Subject Evaluation Rubric Canvas (Kurang, Cukup Baik, Baik, Sangat Baik) */
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
 
 const LOGICAL_WIDTH = 820;
 const LOGICAL_HEIGHT = 174;

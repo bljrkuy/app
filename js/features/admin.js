@@ -1,12 +1,12 @@
 /* Admin Command Center — 9 Full Tabs (Overview/Telemetry, Users, Gift XP, Certificates, Rooms, Content/FAQ/Voting, Moderation, Letters, Email) */
-import { api } from '/js/api-client.js';
-import { isAdminUser } from '/js/auth.js';
-import { cleanReadableText, escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { BADGE_CATALOG } from '/js/levels.js';
-import { navigateTo } from '/js/router.js';
-import { state } from '/js/session.js';
-import { showToast } from '/js/components/toast.js';
+import { api } from '../api-client.js';
+import { isAdminUser } from '../auth.js';
+import { cleanReadableText, escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { BADGE_CATALOG } from '../levels.js';
+import { navigateTo } from '../router.js';
+import { state } from '../session.js';
+import { showToast } from '../components/toast.js';
 
 const ADMIN_TABS = [
   { id: 'overview', label: 'Overview & AI' },

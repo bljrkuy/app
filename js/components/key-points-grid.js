@@ -1,5 +1,5 @@
 /* Concept Key Points & Formula Grid Component */
-import { escapeHtml, cleanReadableText } from '/js/format-text.js';
+import { escapeHtml, cleanReadableText } from '../format-text.js';
 
 export function renderKeyPointsGridHtml(concepts = []) {
   if (!Array.isArray(concepts) || concepts.length === 0) {

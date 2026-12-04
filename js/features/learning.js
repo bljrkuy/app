@@ -1,21 +1,21 @@
 /* Pusat Belajar (Learning Center) — File Upload / Text / Quick Topic -> AI Pipeline -> 7 Interactive Result Tabs + Realistic Whiteboard */
-import { api } from '/js/api-client.js';
+import { api } from '../api-client.js';
 import {
   awardLearningXp,
   deleteNote,
   saveDocument,
   saveNote,
   updateDocumentVisuals,
-} from '/js/database.js';
-import { cleanReadableText, escapeHtml, formatInlineRichHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { navigateTo } from '/js/router.js';
-import { state } from '/js/session.js';
-import { renderKeyPointsGridHtml } from '/js/components/key-points-grid.js';
-import { bindSmartHighlightReader, renderSmartHighlightReaderHtml } from '/js/components/smart-highlight-reader.js';
-import { showToast } from '/js/components/toast.js';
-import { inferVisualSceneFromTopic, mountVisualConceptCanvas, renderVisualCanvasShellHtml } from '/js/features/visual-canvas.js';
-import { openWhiteboardModal } from '/js/features/whiteboard.js';
+} from '../database.js';
+import { cleanReadableText, escapeHtml, formatInlineRichHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { navigateTo } from '../router.js';
+import { state } from '../session.js';
+import { renderKeyPointsGridHtml } from '../components/key-points-grid.js';
+import { bindSmartHighlightReader, renderSmartHighlightReaderHtml } from '../components/smart-highlight-reader.js';
+import { showToast } from '../components/toast.js';
+import { inferVisualSceneFromTopic, mountVisualConceptCanvas, renderVisualCanvasShellHtml } from './visual-canvas.js';
+import { openWhiteboardModal } from './whiteboard.js';
 
 const RESULT_TABS = [
   { id: 'deep', label: 'Penjelasan Mendalam', icon: 'bookOpen' },

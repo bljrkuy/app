@@ -1,8 +1,8 @@
 /* Client State-Backed Workspace Database API Wrapper */
-import { api } from '/js/api-client.js';
-import { applyTheme, setState, state } from '/js/session.js';
-import { playLearningSound } from '/js/sound.js';
-import { showToast } from '/js/components/toast.js';
+import { api } from './api-client.js';
+import { applyTheme, setState, state } from './session.js';
+import { playLearningSound } from './sound.js';
+import { showToast } from './components/toast.js';
 
 export async function bootstrapWorkspace() {
   const data = await api.get('/api/user/bootstrap');

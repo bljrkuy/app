@@ -1,11 +1,11 @@
 /* Diagnostic 4-Step Onboarding Gate */
-import { APP_CONFIG } from '/config/app-config.js';
-import { awardLearningXp, updateProfile } from '/js/database.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { state } from '/js/session.js';
-import { renderLogoHtml } from '/js/components/logo.js';
-import { showToast } from '/js/components/toast.js';
+import { APP_CONFIG } from '../../config/app-config.js';
+import { awardLearningXp, updateProfile } from '../database.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { state } from '../session.js';
+import { renderLogoHtml } from '../components/logo.js';
+import { showToast } from '../components/toast.js';
 
 const GOALS = [
   'Mengejar ketertinggalan materi sekolah/kampus',

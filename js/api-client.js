@@ -62,7 +62,10 @@ async function request(method, path, body = undefined, isUpload = false) {
     : { raw: await response.text().catch(() => '') };
 
   if (!response.ok) {
-    const errMsg = data?.error || data?.message || `Permintaan gagal (${response.status}).`;
+    const looksLikeStatic404 = !contentType.includes('application/json') && (response.status === 404 || response.status === 405);
+    const errMsg = looksLikeStatic404
+      ? 'Endpoint API lokal belum aktif (hanya halaman statis yang berjalan). Jalankan "npm install && npm start" di Node.js lalu buka http://localhost:3000.'
+      : (data?.error || data?.message || `Permintaan gagal (${response.status}).`);
     const err = new Error(errMsg);
     err.status = response.status;
     err.data = data;

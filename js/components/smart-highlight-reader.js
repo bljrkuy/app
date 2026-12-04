@@ -1,8 +1,8 @@
 /* Smart Highlight Reader — Select any text excerpt to save directly to Notes & Vault */
-import { cleanReadableText, escapeHtml } from '/js/format-text.js';
-import { saveNote } from '/js/database.js';
-import { showToast } from '/js/components/toast.js';
-import { icon } from '/js/icons.js';
+import { cleanReadableText, escapeHtml } from '../format-text.js';
+import { saveNote } from '../database.js';
+import { showToast } from './toast.js';
+import { icon } from '../icons.js';
 
 export function renderSmartHighlightReaderHtml({ text = '', title = 'Sorotan Materi' }) {
   const cleaned = cleanReadableText(text);

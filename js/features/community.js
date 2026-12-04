@@ -1,15 +1,15 @@
 /* Community Workspace — Real-time WebSocket Rooms, Group Picker, Polls, AI Assistant, Moderation & Realistic Whiteboard */
-import { APP_CONFIG } from '/config/app-config.js';
-import { api, getStoredToken } from '/js/api-client.js';
-import { awardLearningXp } from '/js/database.js';
-import { escapeHtml, formatInlineRichHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { isAdminUser } from '/js/auth.js';
-import { state } from '/js/session.js';
-import { openModal, closeModal } from '/js/components/modal.js';
-import { renderThemedAvatar } from '/js/components/themed-avatar.js';
-import { showToast } from '/js/components/toast.js';
-import { openWhiteboardModal } from '/js/features/whiteboard.js';
+import { APP_CONFIG } from '../../config/app-config.js';
+import { api, getStoredToken } from '../api-client.js';
+import { awardLearningXp } from '../database.js';
+import { escapeHtml, formatInlineRichHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { isAdminUser } from '../auth.js';
+import { state } from '../session.js';
+import { openModal, closeModal } from '../components/modal.js';
+import { renderThemedAvatar } from '../components/themed-avatar.js';
+import { showToast } from '../components/toast.js';
+import { openWhiteboardModal } from './whiteboard.js';
 
 export function renderCommunityHtml() {
   return `<div id="community-module-root"></div>`;

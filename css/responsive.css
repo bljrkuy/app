@@ -38,4 +38,5 @@
   .bk-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .bk-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .community-layout { grid-template-columns: 280px 1fr; }
+  .tutor-grid-wrap { grid-template-columns: 1fr 300px !important; }
 }

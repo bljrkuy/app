@@ -1,11 +1,11 @@
 /* Peringkat (Leaderboard), Level Tiers & Badge Showcase */
-import { api } from '/js/api-client.js';
-import { isAdminUser } from '/js/auth.js';
-import { escapeHtml } from '/js/format-text.js';
-import { icon } from '/js/icons.js';
-import { BADGE_CATALOG, LEVELS } from '/js/levels.js';
-import { state } from '/js/session.js';
-import { renderThemedAvatar } from '/js/components/themed-avatar.js';
+import { api } from '../api-client.js';
+import { isAdminUser } from '../auth.js';
+import { escapeHtml } from '../format-text.js';
+import { icon } from '../icons.js';
+import { BADGE_CATALOG, LEVELS } from '../levels.js';
+import { state } from '../session.js';
+import { renderThemedAvatar } from '../components/themed-avatar.js';
 
 export function renderLeaderboardHtml() {
   return `<div id="leaderboard-module-root"></div>`;
